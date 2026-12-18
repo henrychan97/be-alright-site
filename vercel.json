@@ -1,0 +1,8 @@
+{
+  "redirects": [
+    { "source": "/form", "destination": "/calendar", "permanent": false },
+    { "source": "/application", "destination": "/calendar", "permanent": false },
+    { "source": "/application-b", "destination": "/calendar-l", "permanent": false },
+    { "source": "/application-l", "destination": "/calendar-l", "permanent": false }
+  ]
+}
